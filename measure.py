@@ -13,7 +13,7 @@ import os
 from typing import List, Dict, Any
 from dotenv import load_dotenv
 from torchvision.ops import box_iou
-from scripts.utils import get_image_tensor, read_image, scale, build_detector
+from utils import get_image_tensor, read_image, scale, build_detector
 
 # EgoBlur specific import for model handling and image processing. Change the imports if you want to change the model.
 from gen2.script.predictor import ClassID
