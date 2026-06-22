@@ -123,6 +123,10 @@ Run it as:
 python plot.py
 ```
 
+Then, you will get a `png` file like this:
+
+![image](example.png)
+
 ## License
     Copyright [2026] [Mychel Lopes Segrini]
 
