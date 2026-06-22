@@ -8,20 +8,20 @@
 
 **Affiliation:** Williams College and LASIGE, University of Lisbon
 
-This pipeline was originally developed to measure the performance of the [EgoBlur](https://github.com/facebookresearch/EgoBlur) model by Meta when blurring faces and license plates in images taken in the streets of Lisbon. However, it is designed to be highly modular. You can easily modify the codebase to benchmark any object detection model and produce publication-ready visualizations (AP, AR, and ECE).
+This pipeline was originally developed to measure the performance of the [EgoBlur](https://github.com/facebookresearch/EgoBlur) model by Meta when blurring faces and license plates in images taken in the streets of Lisbon. However, it is designed to be highly modular. You can easily modify the codebase to benchmark any object detection model and produce publication-ready visualizations (with AP, AR, and ECE).
 
 ---
 
 ## Installation
 
-For this installation, you will need to have `pip` and `python`. Go to your preferred directory and clone this repository. Use your preferred virtual environment. If you use Conda, paste the following for creating and activating a virtual environment:
+For this installation, you will need to have `pip` and `python`. Go to your preferred directory and clone this repository. Use your preferred virtual environment. If you use Conda, paste the following to create and activate a virtual environment:
 
 ```bash
 conda create --name model-eval python=3.11 &&
 conda activate model-eval
 ```
 
-Then, for getting the required packages, paste the following:
+Then, to get the required packages, paste the following:
 
 ```bash
 pip install torch torchvision &&
@@ -53,7 +53,7 @@ DATA_PATH = "dataset"
 
 Follow [these final installation instructions](https://github.com/wkentaro/labelme#installation) for installing and using LabelMe, an open-source image annotation tool. Use `uv` to install LabelMe, as it is the most recommended way.
 
-Do any modification to the code to fit your model.
+Do any modifications to the code to fit your model.
 
 ## Usage
 
@@ -73,7 +73,7 @@ Run it as:
 python create_jsons.py
 ```
 
-If you have a big batch of images, it is preferrable to have a GPU. The code will recognize easily if you have an NVIDIA GPU.
+If you have a big batch of images, it is preferable to have a GPU. The code will recognize easily if you have an NVIDIA GPU.
 
 ### 2. `LabelMe`
 
@@ -85,7 +85,7 @@ The JSONs have the same name as their respective images, so opening the director
 uv tool run labelme
 ```
 
-Click in "Open Directory" and open the batch of images. The software is pretty intuitive, but here are a few shortcuts:
+Click on "Open Directory" and open the batch of images. The software is pretty intuitive, but here are a few shortcuts:
 
 - `D` moves to the next image
 - `A` moves to the previous image
